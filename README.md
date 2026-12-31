@@ -92,30 +92,6 @@ The `backend/telemetry/` directory implements an abstract `TelemetryProvider` in
 
 ---
 
-## Running the Platform
-
-### Prerequisites
-- Python 3.10+
-- Node.js 18+
-
-### 1. Backend Service
-```bash
-# From repository root:
-python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
-```
-- API Swagger Documentation: `http://localhost:8000/docs`
-- Live WebSocket Stream: `ws://localhost:8000/ws/telemetry`
-
-### 2. Frontend C2 Dashboard
-```bash
-cd frontend
-npm install
-npm run dev
-```
-- Dashboard URL: `http://localhost:5173`
-
----
-
 ## REST Endpoints Overview
 
 | Endpoint | Method | Description |
